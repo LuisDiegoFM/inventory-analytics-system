@@ -1,0 +1,46 @@
+2026-02-26 15:32:09,286 - INFO - ETL process started.
+2026-02-26 15:32:09,936 - INFO - Data extracted successfully. Rows: 657000
+2026-02-26 15:34:22,430 - INFO - ETL process started.
+2026-02-26 15:34:22,912 - INFO - Data extracted successfully. Rows: 657000
+2026-02-26 15:34:22,947 - INFO - Data validation completed.
+2026-02-26 15:34:23,147 - INFO - Transformation completed.
+2026-02-26 15:34:26,588 - INFO - Data loaded into SQLite successfully.
+2026-02-26 15:34:26,588 - INFO - ETL process completed successfully.
+2026-02-26 15:57:08,191 - INFO - ETL process started.
+2026-02-26 15:57:08,638 - INFO - Data extracted successfully. Rows: 657000
+2026-02-26 15:57:08,668 - INFO - Data validation completed.
+2026-02-26 15:57:08,837 - INFO - Transformation completed.
+2026-02-26 15:57:11,724 - INFO - Data loaded into SQLite successfully.
+2026-02-26 16:00:50,635 - INFO - ETL process started.
+2026-02-26 16:00:51,061 - INFO - Data extracted successfully. Rows: 657000
+2026-02-26 16:00:51,093 - INFO - Data validation completed.
+2026-02-26 16:00:51,254 - INFO - Transformation completed.
+2026-02-26 16:00:53,842 - INFO - Data loaded into SQLite successfully.
+2026-02-26 16:02:41,170 - INFO - ETL process started.
+2026-02-26 16:02:41,595 - INFO - Data extracted successfully. Rows: 657000
+2026-02-26 16:02:41,626 - INFO - Data validation completed.
+2026-02-26 16:02:41,785 - INFO - Transformation completed.
+2026-02-26 16:02:44,377 - INFO - Data loaded into SQLite successfully.
+2026-02-26 16:05:15,836 - INFO - ETL process started.
+2026-02-26 16:05:16,226 - INFO - Data extracted successfully. Rows: 657000
+2026-02-26 16:05:16,263 - INFO - Data validation completed.
+2026-02-26 16:05:16,421 - INFO - Transformation completed.
+2026-02-26 16:05:18,991 - INFO - Data loaded into SQLite successfully.
+2026-02-26 16:05:18,991 - INFO - ETL process completed successfully.
+2026-02-26 16:08:46,735 - INFO - ETL process started.
+2026-02-26 16:08:47,130 - INFO - Data extracted successfully. Rows: 657000
+2026-02-26 16:08:47,172 - INFO - Data validation completed.
+2026-02-26 16:08:47,335 - INFO - Transformation completed.
+2026-02-26 16:08:49,776 - INFO - Data loaded into SQLite successfully.
+2026-02-26 16:08:49,845 - INFO - ETL process completed successfully.
+2026-02-26 16:17:48,195 - INFO - ETL process started.
+2026-02-26 16:17:48,598 - INFO - Data extracted successfully. Rows: 657000
+2026-02-26 16:17:48,617 - INFO - Data validation completed.
+2026-02-26 16:17:48,775 - INFO - Transformation completed.
+2026-02-26 16:17:51,401 - INFO - Data loaded into SQLite successfully.
+2026-02-26 16:18:24,417 - INFO - ETL process started.
+2026-02-26 16:18:24,857 - INFO - Data extracted successfully. Rows: 657000
+2026-02-26 16:18:24,881 - INFO - Data validation completed.
+2026-02-26 16:18:25,038 - INFO - Transformation completed.
+2026-02-26 16:18:27,514 - INFO - Data loaded into SQLite successfully.
+2026-02-26 16:18:27,563 - INFO - ETL + ABC process completed successfully.
