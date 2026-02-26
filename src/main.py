@@ -7,7 +7,6 @@ from src.analytics.abc import calculate_abc_classification
 
 import logging
 
-
 def main():
 
     # Configurar logger
